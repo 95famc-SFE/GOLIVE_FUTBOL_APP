@@ -8,7 +8,7 @@ import java.util.List;
 
 public class EquipoDAO {
 
-    // 1. INSERTAR (Ya lo tenías, lo dejamos igual)
+    // 1. INSERTAR
     public boolean insertarEquipo(Equipo equipo) {
         String sql = "INSERT INTO equipo (nombre, entrenador, logo_url, FK_id_torneo, FK_id_usuario_manager) VALUES (?, ?, ?, 1, 1)";
         try (Connection con = ConexionDB.obtenerConexion();
@@ -44,7 +44,7 @@ public class EquipoDAO {
         return lista;
     }
 
-    // 3. ACTUALIZAR (Lo que pidió la instructora Diana)
+    // 3. ACTUALIZAR 
     public boolean actualizarEquipo(Equipo equipo) {
         String sql = "UPDATE equipo SET nombre = ?, entrenador = ?, logo_url = ? WHERE id_equipo = ?";
         try (Connection con = ConexionDB.obtenerConexion();
@@ -60,7 +60,7 @@ public class EquipoDAO {
         }
     }
 
-    // 4. ELIMINAR (Lo que también pidió la instructora)
+    // 4. ELIMINAR
     public boolean eliminarEquipo(int id) {
         String sql = "DELETE FROM equipo WHERE id_equipo = ?";
         try (Connection con = ConexionDB.obtenerConexion();
