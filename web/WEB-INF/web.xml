@@ -4,8 +4,16 @@
         <servlet-name>EquipoServlet</servlet-name>
         <servlet-class>com.golive.controlador.EquipoServlet</servlet-class>
     </servlet>
+    <servlet>
+        <servlet-name>StreamingServlet</servlet-name>
+        <servlet-class>com.golive.controlador.StreamingServlet</servlet-class>
+    </servlet>
     <servlet-mapping>
         <servlet-name>EquipoServlet</servlet-name>
         <url-pattern>/EquipoServlet</url-pattern>
+    </servlet-mapping>
+    <servlet-mapping>
+        <servlet-name>StreamingServlet</servlet-name>
+        <url-pattern>/StreamingServlet</url-pattern>
     </servlet-mapping>
 </web-app>
